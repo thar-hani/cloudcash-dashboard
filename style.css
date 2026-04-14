@@ -1,0 +1,206 @@
+*{
+  margin: 0px;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:sans-serif;
+  color: rgb(74, 75, 76);
+}
+
+.container{
+    display: grid;
+    grid-template-columns: 220px 1fr 1fr; /* fixed sidebar */
+    gap: 15px;
+    padding: 10px;
+}
+
+.aside{
+  background-color: rgb(183, 182, 182);
+  display: grid;
+  justify-content: start;
+  grid-template-rows: auto 1fr auto;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.mid{
+  display: grid;
+  align-content: start;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.mid .tags{
+  display: grid;
+  grid-template-columns: 30px 1fr;
+  align-items: center;
+  gap: 10px;
+}
+
+.bottum-left{
+    margin-top: auto;   
+    text-align: center;
+}
+
+.bottum-left img{
+    margin: 0 auto;
+    display: block;
+}
+
+.bottum-left p{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+.bottum-left button{
+    padding: 10px;
+    border-radius: 10px ;
+    background-color: orange;
+    margin-bottom: 20px; 
+}
+
+.container2{
+  display: grid;
+  grid-template-rows: auto auto 1fr;
+  gap: 15px;
+}
+
+nav .left p{
+    padding: 7px 0 0 0;
+}
+
+#card{
+    margin: 20px 0 0 10px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #d2d1d1;
+    border: 1px solid #d2d1d1;
+}
+
+.card{
+    display: flex;
+    justify-content: space-between; /* align left & right */
+    align-items: center;
+}
+
+
+.bottom {
+    display: flex;
+    justify-content: space-between;
+}
+
+.right-card{
+    display: flex;
+    align-items: flex-end;
+    flex-direction: column;
+}
+
+.Deacivate{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.history{
+    background-color: #d2d1d1;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 20PX 10px 10px 10PX;
+}
+
+.heads{
+    display: flex;
+    justify-content: space-between;
+}
+
+.history h3{
+    padding: 10px;
+}
+
+.sub{
+    display: flex;
+    justify-content: space-between;
+}
+
+.sub p{
+    margin: 10px;
+}
+
+.right-nav{
+  display: flex;
+  justify-content: flex-end; 
+  align-items: center;
+  gap: 10px;
+}
+
+.profile{
+  background-color: orange;
+  border-radius: 50%;
+}
+
+
+.card-container{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.kuttycard{
+    padding: 40px ;
+    border-radius: 10px;
+    background-color: #d2d1d1;
+}
+
+.kuttycard img{
+    margin: 5px;
+    display: flex;
+    margin-top: 30px;
+}
+
+.percentage h3{
+    margin: 30px;
+}
+
+.contact {
+    display: flex;
+}
+
+.pic{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    gap: 1px;
+}
+
+.text{
+    display: flex;
+    justify-content: flex-start;
+    gap: 10px;
+}
+
+.buttons{
+    display: flex;
+    align-items: flex-start;
+}
+
+.buttons p{
+    display: flex;
+    padding: 10px 10px 10px 30px;
+    border: 1px solid gray;
+    border-radius: 10px;
+}
+
+.buttons button{
+    padding: 18px;
+    display: flex;
+    border-radius: 10px;
+    border: 1px solid;
+    background-color: orange;
+}
+
+
+/* CARD IMAGE */
+.red-card img{
+  width: 100%;
+  border-radius: 10px;
+}
